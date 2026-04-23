@@ -1,0 +1,13 @@
+# --- STM32CubeIDE (Eclipse) ---
+# Ignorar carpetas de compilación (donde están los .hex, .bin, .obj)
+Debug/
+Release/
+# Archivos de configuración local que varían según la PC
+.settings/
+.metadata/
+# Archivos generados que no son código fuente
+*.elf
+*.list
+*.map
+*.hex
+*.bin
